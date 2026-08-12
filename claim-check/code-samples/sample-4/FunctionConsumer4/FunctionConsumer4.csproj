@@ -12,8 +12,8 @@
 				<PackageReference Include="Microsoft.Azure.Functions.Worker" Version="2.52.0" />
 				<PackageReference Include="Azure.Messaging.EventHubs" Version="5.12.2" />
 				<PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.EventHubs" Version="6.5.0" />
-				<PackageReference Include="Microsoft.Azure.Functions.Worker.Sdk" Version="2.0.7" />
-				<PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Http.AspNetCore" Version="2.1.0" />
+				<PackageReference Include="Microsoft.Azure.Functions.Worker.Sdk" Version="2.1.0" />
+				<PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Http.AspNetCore" Version="2.1.1" />
 				<!-- Pinned to 2.x: WorkerService 3.x restructured internals around OpenTelemetry, breaking the deep integration
 				     used by Microsoft.Azure.Functions.Worker.ApplicationInsights (built against 2.x internal APIs).
 				     https://github.com/Azure/azure-functions-dotnet-worker/issues/3322
